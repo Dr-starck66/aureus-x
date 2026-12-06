@@ -24,3 +24,7 @@ Google Maps Platform should have Maps JavaScript API enabled. Restrict the brows
 ## Deploy
 
 The repository is structured for Vercel with static frontend files and `/api/*.js` serverless functions.
+
+---
+
+**ASTRA Ω public research portfolio:** [Explore related public projects and reproducibility resources](https://github.com/Dr-starck66/library/blob/main/ASTRA-PROFILE-README.md).
